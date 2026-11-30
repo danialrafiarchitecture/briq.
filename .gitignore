@@ -1,0 +1,18 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+*/build/
+.idea/
+*.iml
+.kotlin/
+.cxx/
+captures/
+*.jks
+*.keystore
+*.hprof
+local.properties
+
+# Reference & temporary assets
+.reference/
+.agents/
